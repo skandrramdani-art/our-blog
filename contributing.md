@@ -159,7 +159,7 @@ To earn Bitcoin bounties for your contributions, you **must** include the `close
 5. Click "Update Comment"
 
 **Option 2: Ask for Help**
-\
+
 If you cannot edit the PR, ask the repository owner to add the `close` syntax for you.
 
 {% hint style="warning" %}
